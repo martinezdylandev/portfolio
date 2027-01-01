@@ -5,10 +5,7 @@ import ProjectsList from "../../features/projects-list/ProjectsList";
 const HomePage = () => {
    return (
       <>
-         <PageMeta
-            title="Dylan Martinez — Portfolio"
-            description="Portfolio of Dylan Martinez — full-stack developer. Discover selected projects, case studies, and the technologies behind them."
-         />
+         <PageMeta title="Dylan Martinez — Portfolio" description="Portfolio of Dylan Martinez — full-stack developer. Discover selected projects, case studies, and the technologies behind them." />
          <div className="home-page">
             <AboutMe />
             <ProjectsList />

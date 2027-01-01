@@ -16,12 +16,7 @@ export const CATEGORY_NAME: string[] = ["ME", "VALUES", "TOOLS", "STORY"];
 
 export const CATEGORY_DESCRIPTION: string[] = ["THE WHY", "THE HOW", "UNDER CONSTRUCTION..."];
 
-export const INTRO_TEXTS: string[] = [
-   "I'm a Product-oriented Full-Stack Software Developer from Argentina, based in Copenhagen, Denmark, building thoughtful products with purpose and care.",
-   "With 7+ years in CX and digital transformation, I bring product thinking, technical depth, and a strong sense of ownership to every project every day.",
-   "I care deeply about what I build, and I combine first-principles thinking with clear conventions and a deep understanding of client needs in practice.",
-   "I work end to end, collaborate closely, and design durable web applications that balance user experience, performance, usability, and long-term value.",
- ];
+export const INTRO_TEXTS: string[] = ["I'm a Product-oriented Full-Stack Software Developer from Argentina, based in Copenhagen, Denmark, building thoughtful products with purpose and care.", "With 7+ years in CX and digital transformation, I bring product thinking, technical depth, and a strong sense of ownership to every project every day.", "I care deeply about what I build, and I combine first-principles thinking with clear conventions and a deep understanding of client needs in practice.", "I work end to end, collaborate closely, and design durable web applications that balance user experience, performance, usability, and long-term value."];
 
 export type PhilosophyColumns = "Column N1" | "Column N2" | "Column N3" | "Column N4";
 
