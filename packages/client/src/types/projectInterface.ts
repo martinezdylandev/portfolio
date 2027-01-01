@@ -29,4 +29,5 @@ export interface ProjectInterface {
    project_timeline_event_05: string;
    project_external_url: string | null;
    project_slug: string;
+   project_meta_description: string | null;
 }

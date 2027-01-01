@@ -1,4 +1,5 @@
 import HttpErrorFallback from "@/components/http-error-fallback/HttpErrorFallback";
+import PageMeta from "@/components/page-meta/PageMeta";
 import React from "react";
 import { useParams } from "react-router";
 import useFetchData from "../../utils/hooks/useFetchData/useFetchData";
@@ -42,14 +43,19 @@ const Project = (): React.ReactElement => {
       );
    }
 
+   const metaDescription = project.project_meta_description ?? project.project_description;
+
    return (
-      <div className="project__container flex flex-col" aria-label={PROJECT_ARIA_LABEL}>
-         <ProjectMainCover project={project} isDesktop={isDesktop} />
-         <ProjectOverview project={project} isDesktop={isDesktop} />
-         <ProjectTimeline project={project} isDesktop={isDesktop} />
-         <ProjectResults project={project} isDesktop={isDesktop} />
-         <ProjectRelated isDesktop={isDesktop} />
-      </div>
+      <>
+         <PageMeta title={`${project.project_name} — Dylan Martinez`} description={metaDescription} />
+         <div className="project__container flex flex-col" aria-label={PROJECT_ARIA_LABEL}>
+            <ProjectMainCover project={project} isDesktop={isDesktop} />
+            <ProjectOverview project={project} isDesktop={isDesktop} />
+            <ProjectTimeline project={project} isDesktop={isDesktop} />
+            <ProjectResults project={project} isDesktop={isDesktop} />
+            <ProjectRelated isDesktop={isDesktop} />
+         </div>
+      </>
    );
 };
 
