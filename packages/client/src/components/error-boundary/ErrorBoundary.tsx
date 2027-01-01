@@ -2,12 +2,12 @@ import * as React from "react";
 import { ErrorBoundaryProps, ErrorBoundaryState } from "./data/errorBoundaryData";
 
 class ErrorBoundary extends React.Component<ErrorBoundaryProps, ErrorBoundaryState> {
-   constructor(props) {
+   constructor(props: ErrorBoundaryProps) {
       super(props);
       this.state = { hasError: false };
    }
 
-   static getDerivedStateFromError(_error: Error): Partial<ErrorBoundaryState> {
+   static getDerivedStateFromError(): Partial<ErrorBoundaryState> {
       return { hasError: true };
    }
 

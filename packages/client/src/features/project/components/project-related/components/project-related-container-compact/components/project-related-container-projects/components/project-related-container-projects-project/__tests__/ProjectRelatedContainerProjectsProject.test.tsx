@@ -59,7 +59,7 @@ describe("ProjectRelatedContainerProjects tests", () => {
       const listItem = screen.getByRole("listitem");
       const linkElement = within(listItem).getByRole("link");
 
-      expect(linkElement).toHaveAttribute("href", `/projects/${mockProjectItem.project_name}`);
+      expect(linkElement).toHaveAttribute("href", `/projects/${mockProjectItem.project_slug}`);
       expect(linkElement).toBeInTheDocument();
    });
 

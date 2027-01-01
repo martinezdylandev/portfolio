@@ -22,18 +22,21 @@ const mockProjects = [
    {
       project_id: 0,
       project_name: "Project 1",
+      project_slug: "project-1",
       project_description: "Description 1",
       project_technologies: "Technologies 1",
    },
    {
       project_id: 1,
       project_name: "Project 2",
+      project_slug: "project-2",
       project_description: "Description 2",
       project_technologies: "Tech 2",
    },
    {
       project_id: 2,
       project_name: "Project 3",
+      project_slug: "project-3",
       project_description: "Description 3",
       project_technologies: "Tech 3",
    },
