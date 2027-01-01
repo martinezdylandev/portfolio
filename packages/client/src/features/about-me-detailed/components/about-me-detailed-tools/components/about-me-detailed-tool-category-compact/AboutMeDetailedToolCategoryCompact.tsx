@@ -6,10 +6,9 @@ import { useAboutMeDetailedToolCategoryAnimations } from "../../utils/useAboutMe
 interface AboutMeDetailedToolCategoryCompactProps {
    category: ToolCategory;
    isFirst?: boolean;
-   isLast?: boolean;
 }
 
-const AboutMeDetailedToolCategoryCompact = ({ category, isFirst = false, isLast = false }: AboutMeDetailedToolCategoryCompactProps): React.ReactElement => {
+const AboutMeDetailedToolCategoryCompact = ({ category, isFirst = false }: AboutMeDetailedToolCategoryCompactProps): React.ReactElement => {
    const { initial, whileInView, transition, viewport } = useAboutMeDetailedToolCategoryAnimations();
 
    return (

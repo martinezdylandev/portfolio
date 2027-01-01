@@ -17,7 +17,7 @@ const AboutMeDetailedToolsCompact = (): React.ReactElement => {
             </div>
          </motion.div>
          {ABOUT_ME_DETAILED_TOOL_CATEGORIES.map((category, index) => (
-            <AboutMeDetailedToolCategoryCompact key={category.title} category={category} isFirst={index === 0} isLast={index === ABOUT_ME_DETAILED_TOOL_CATEGORIES.length - 1} />
+            <AboutMeDetailedToolCategoryCompact key={category.title} category={category} isFirst={index === 0} />
          ))}
       </div>
    );

@@ -1,6 +1,7 @@
 import React from "react";
 import { Link } from "react-router";
 import type { ProjectInterface } from "../../../../../../types/projectInterface";
+import { formatProjectName } from "../../../../../../utils/format-project-name/formatProjectName";
 import { useDynamicInputStyling } from "../../../../../../utils/hooks/useDynamicInputStyling/useDynamicInputStyling";
 import useFetchData from "../../../../../../utils/hooks/useFetchData/useFetchData";
 import { useHeaderProjectsCommandProcessor } from "../../../../../../utils/hooks/useHeaderProjectsCommandProcessor/useHeaderProjectsCommandProcessor";
@@ -50,7 +51,7 @@ const HeaderNavigationRetro = (): React.ReactElement => {
                   {projects.map((project) => (
                      <li key={project.project_id} className={`header__navigation-retro-list-item p-2.5 hover:${theme === "light" ? "bg-[#ABC4FF]" : "bg-[#EDF2FB]"} cursor-pointer`}>
                         <Link to={`/projects/${project.project_slug}`} className={`header__navigation-retro-list-link block w-full font-mono ${theme === "light" ? "text-[#E2EAFC]" : "text-[#B6CCFE]"}`}>
-                           <span className="header__navigation-retro-list-link-text block w-full">{formatName(project.project_name)}</span>
+                           <span className="header__navigation-retro-list-link-text block w-full">{formatProjectName(project.project_name)}</span>
                         </Link>
                      </li>
                   ))}
