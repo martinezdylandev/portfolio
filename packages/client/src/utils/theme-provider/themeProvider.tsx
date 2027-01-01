@@ -1,6 +1,6 @@
 import { ReactNode, useEffect, useState } from "react";
-import { ThemeContextType, ThemeMode } from "../themeContext/data/themeContextData";
-import { themeContext } from "../themeContext/themeContext";
+import { ThemeContextType, ThemeMode } from "../theme-context/data/themeContextData";
+import { themeContext } from "../theme-context/themeContext";
 
 export const ThemeProvider = ({ children }: { children: ReactNode }) => {
    const [theme, setTheme] = useState<ThemeMode>(() => {

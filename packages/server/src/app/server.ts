@@ -3,7 +3,7 @@ import express from "express";
 import path from "path";
 import { fileURLToPath } from "url";
 import contactRoutes from "../routes/contact-routes/contactRoutes.js";
-import projectRoutes from "../routes/projectRoutes/projectRoutes.js";
+import projectRoutes from "../routes/project-routes/projectRoutes.js";
 import { corsOptions } from "./data/serverData.js";
 
 const server = express();
