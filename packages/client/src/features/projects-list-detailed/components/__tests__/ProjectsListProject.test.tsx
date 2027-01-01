@@ -1,6 +1,6 @@
 import { render, screen, waitFor, within } from "@testing-library/react";
 import { MemoryRouter } from "react-router";
-import { themeContext } from "../../../../utils/themeContext/themeContext";
+import { themeContext } from "../../../../utils/theme-context/themeContext";
 import ProjectsListProject from "../ProjectsListDetailedProject";
 import { mockProjects, resetModes, setupLightMode } from "./test-utils/testUtils";
 

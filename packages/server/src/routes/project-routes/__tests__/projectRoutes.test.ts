@@ -2,7 +2,7 @@ import express from "express";
 import request from "supertest";
 import projectRoutes from "../projectRoutes.js";
 
-vi.mock("../../../controllers/projectController/projectController.js", () => {
+vi.mock("../../../controllers/project-controller/projectController.js", () => {
    return {
       getAllProjects: vi.fn((_req, res) => res.status(200).json([])),
       getProjectBySlug: vi.fn((req, res) => {
